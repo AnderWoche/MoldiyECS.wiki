@@ -43,6 +43,6 @@ You can use `setIterationPerSecond()` to limit the iterations per second of the 
 #Start the World
 ```java
 World w = new World();
-**w.initializeAndStart();**
+w.initializeAndStart();
 ```
 Once you have entered all systems you only need to initialize and start systems, but note that after calling `initializeAndStart()`; you cannot add more systems.
