@@ -38,4 +38,4 @@ ThreadedSystemGroup myNewGroup = w.getSystemManager().createThreadedSystemGroup(
 
 myNewGroup.setIterationPerSecond(120); //The Group iterate now 120 times per Second.
 ```
-You can use setIterationPerSecond() to limit the iterations per second of the systems in the group to get your desired tick rate. If you do not call the method it is unlimited.
+You can use `setIterationPerSecond()` to limit the iterations per second of the systems in the group to get your desired tick rate. If you do not call the method it is unlimited.
