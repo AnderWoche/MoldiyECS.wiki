@@ -17,6 +17,7 @@ w.getSystemManager().addSystem(new MySystem(), w.getSystemManager().getMainSyste
 
 You can also use the frame work single threaded by putting each system in the main thread group. But then it would be better to use [artemis-odb](https://github.com/junkdog/artemis-odb/wiki/World/_edit) unless you want to use multi-threaded.
 
+Each group represents one thread.
 There are 2 types of groups The "normal" group `SystemGroup` and the `ThreadedSystemGroup`. The "Normal" group can only be accessed with `w.getSystemManager().getMainSystemGroup()`, ALL other groups you create are ThreadedSystemGroups.
 ```java
 World w = new World();
