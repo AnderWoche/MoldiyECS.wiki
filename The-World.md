@@ -1,8 +1,6 @@
 The world is the main class, it contains all managers to use it just write:
 
 ``java
-import de.moldiy.moldiyecs.World;
-
 World w = new World();
 ``
 https://github.com/AnderWoche/MoldiyECS/blob/master/src/main/java/de/moldiy/moldiyecs/World.java
